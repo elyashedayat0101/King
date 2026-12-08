@@ -1,0 +1,16 @@
+export type Child = { id: number; name: string; family: string; age: number; classroom: string; branch: string; status: string; avatar: string | null; parentName: string; phone: string; allergies: string | null; enrolledAt: string };
+export type Attendance = { id: number; childId: number; date: string; status: string; checkIn: string | null; checkOut: string | null };
+export type DailyReport = { id: number; childId: number; date: string; mood: string; meal: string; sleep: string; hygiene: string; activities: string; note: string; teacher: string; status: string };
+export type Message = { id: number; sender: string; role: string; text: string; time: string; read: boolean };
+export type Invoice = { id: number; childId: number; title: string; amount: number; dueDate: string; status: string; paidAt: string | null };
+export type NestEvent = { id: number; title: string; date: string; time: string; location: string; category: string; description: string; color: string };
+export type Task = { id: number; title: string; subtitle: string; time: string; done: boolean; type: string };
+export type Announcement = { id: number; title: string; body: string; tag: string; time: string; important: boolean };
+export type Milestone = { id: number; childId: number; title: string; category: string; date: string; description: string; progress: number };
+export type Memory = { id: number; childId: number; title: string; date: string; image: string; category: string };
+export type Incident = { id: number; childId: number | null; title: string; description: string; severity: string; status: string; time: string };
+export type Staff = { id: number; name: string; role: string; classroom: string | null; status: string; shift: string };
+export type Enrollment = { id: number; childName: string; parentName: string; phone: string; classroom: string; status: string; date: string };
+export type SharedLink = { id: number; resourceType: string; resourceId: number; token: string; title: string; createdBy: string; expiresAt: string | Date | null; active: boolean; viewCount: number; createdAt: string | Date };
+export type NestData = { children: Child[]; attendance: Attendance[]; reports: DailyReport[]; messages: Message[]; invoices: Invoice[]; events: NestEvent[]; tasks: Task[]; announcements: Announcement[]; milestones: Milestone[]; memories: Memory[]; incidents: Incident[]; staff: Staff[]; enrollment: Enrollment[] };
+export type Person = { id: number; name: string; family: string; age: number; classroom: string; branch: string; status: string; avatar: string | null; parentName: string; phone: string; allergies: string | null; enrolledAt: string };
